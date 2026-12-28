@@ -19,7 +19,6 @@ function BuildServer ( $srcDir, $outDir, $target) {
     if ($target) {
         $commandArgs += $( "--runtime", "$($target.Runtime)" )
         $commandArgs += $( "--self-contained", "true" )
-        $commandArgs += "/p:PublishReadyToRun=true"
     }
 
     $commandArgs += "$srcDir"
